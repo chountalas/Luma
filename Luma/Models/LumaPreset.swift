@@ -52,7 +52,7 @@ enum LumaPreset: String, Codable, CaseIterable, Identifiable {
         case .barely:
             PresetProfiles(
                 day: DisplayProfile(kelvin: 6000, brightness: 100, dimOpacity: 0),
-                night: DisplayProfile(kelvin: 5200, brightness: 99, dimOpacity: 0.5),
+                night: DisplayProfile(kelvin: 5200, brightness: 99, dimOpacity: 1),
                 sleep: DisplayProfile(kelvin: 4400, brightness: 96, dimOpacity: 3)
             )
         case .subtle:
