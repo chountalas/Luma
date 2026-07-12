@@ -23,7 +23,7 @@ final class PreferencesStore: ObservableObject {
     private let defaults: UserDefaults
     private let settingsKey = "LumaSettings.v1"
     private let launchAtLoginMigrationKey = "LumaSettings.launchAtLoginDefaulted.v2"
-    private let presetProfileMigrationKey = "LumaSettings.presetProfilesRetuned.v4"
+    private let presetProfileMigrationKey = "LumaSettings.presetProfilesRetuned.v5"
     private static let legacyTransitionSeconds: Double = 3_600
 
     init(defaults: UserDefaults = .standard) {

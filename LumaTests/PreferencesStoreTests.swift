@@ -4,7 +4,8 @@ import XCTest
 @MainActor
 final class PreferencesStoreTests: XCTestCase {
     private let settingsKey = "LumaSettings.v1"
-    private let presetProfileMigrationKey = "LumaSettings.presetProfilesRetuned.v4"
+    private let presetProfileMigrationKey = "LumaSettings.presetProfilesRetuned.v5"
+    private let previousPresetProfileMigrationKey = "LumaSettings.presetProfilesRetuned.v4"
     private let launchAtLoginMigrationKey = "LumaSettings.launchAtLoginDefaulted.v2"
 
     func testBuiltInPresetProfilesRefreshOnFirstMigration() throws {
@@ -79,6 +80,7 @@ final class PreferencesStoreTests: XCTestCase {
         let defaults = try XCTUnwrap(UserDefaults(suiteName: suiteName))
         defaults.removePersistentDomain(forName: suiteName)
         defaults.set(true, forKey: launchAtLoginMigrationKey)
+        defaults.set(true, forKey: previousPresetProfileMigrationKey)
         return defaults
     }
 }
